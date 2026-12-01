@@ -14,5 +14,5 @@ Material per als laboratoris de l'assignatura "Detecció d'Amenaces" del Grau en
 | 7 | Integració de YARA amb Wazuh | [`lab08/`](./lab07/) | [Lab7.pdf](./lab07/Lab7.pdf) |
 | 8 | Funcionalitats EDR-XDR amb Wazuh | [`lab08/`](./lab08/) | [Lab8.pdf](./lab08/Lab8.pdf) |
 | 9 | Integritat de fitxers (File Integrity Monitoring) | [`lab09/`](./lab09/) | [Lab9.pdf](./lab09/Lab9.pdf) |
-| 10 | Resposta automàtica i Pla de ciberseguretat | [`lab10/`](./lab10/) | Lab10.pdf |
+| 10 | Resposta automàtica i Pla de ciberseguretat | [`lab10/`](./lab10/) | [Lab10.pdf](./lab10/Lab10.pdf) |
 | 11 | Cas pràctic integrador final | [`lab11/`](./lab11/) | Lab11.pdf |
